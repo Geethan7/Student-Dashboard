@@ -1,0 +1,10 @@
+{
+  "name": "student-scholarship-dashboard",
+  "private": true,
+  "version": "1.0.0",
+  "description": "GrantPath — interactive student scholarship dashboard",
+  "scripts": {
+    "start": "npx --yes serve . -p 3000",
+    "deploy": "npx --yes vercel --prod"
+  }
+}
