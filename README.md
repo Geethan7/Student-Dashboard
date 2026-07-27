@@ -1,29 +1,35 @@
 # GrantPath — Student Scholarship Dashboard
 
-One-page student home screen for managing **scholarship applications** mid-cycle.
+Production-quality one-page student dashboard for managing **scholarship applications** mid-cycle.
 
-## Live demo
+## Live
 
 https://grantpath-dashboard.vercel.app
 
-(If that alias isn’t ready yet, use the latest production URL from your Vercel project dashboard.)
+## Stack
+
+- Next.js (App Router) + React
+- Tailwind CSS
+- shadcn-style UI primitives (Radix + CVA)
+- Lucide Icons
+- Framer Motion
 
 ## Run locally
 
-Open `index.html` in a browser, or:
-
 ```bash
-npx serve .
+npm install
+npm run dev
 ```
+
+Open [http://localhost:3000](http://localhost:3000).
 
 ## Interactions
 
-1. **Mark request sent** on the “Do this next” card
-2. **Filter** applications by status
-3. **Expand** a scholarship and **check off** checklist items
+1. Complete tasks (checkbox) — progress + activity + toast update  
+2. Filter / search next actions  
+3. Expand deadline cards for documents, notes, and checklist  
+4. Dark mode toggle  
 
-Progress, blockers, and next-step copy update from those actions. State saves to `localStorage`.
-
-## Product notes
+## Product rationale
 
 See [RATIONALE.md](./RATIONALE.md).
